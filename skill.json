@@ -1,0 +1,6 @@
+{
+  "name": "minha-skill-infra",
+  "version": "1.0.0",
+  "description": "Regras de IA para padronização de infraestrutura e integrações",
+  "rulesPath": "./rules"
+}
